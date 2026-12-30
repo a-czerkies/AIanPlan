@@ -6,6 +6,26 @@ Mit AIanPlan bereitest du Projekte vor, planst sie Schritt für Schritt und häl
 
 ![Ein Projekt in AIanPlan](bilder/01_Projekt.png)
 
+## Warum es AIanPlan gibt
+
+Eine KI kann heute ganze Anwendungen bauen. Ob du das Ergebnis gebrauchen kannst, entscheidet sich aber oft schon vorher: Was genau soll entstehen? Was gehört dazu und was nicht? Und woran merkst du, dass es fertig ist? Wer einfach drauflosschreibt, bessert am Ende lange nach.
+
+Mir ging es genauso. Bei einem früheren Projekt mit KI habe ich im Ablauf Fehler gemacht, die viel Zeit gekostet haben. Daraus ist AIanPlan entstanden. Es soll den Umgang mit KI einfacher machen, damit auch Menschen etwas davon haben, die bisher kaum damit gearbeitet haben.
+
+## Für wen es gedacht ist
+
+- **Du hast wenig Erfahrung mit KI** und willst trotzdem ein vernünftiges Ergebnis. Auf Wunsch zeigt dir die App Schritt für Schritt, was du in die KI kopierst und wo die Antwort hinkommt.
+- **Du hast eine Idee für eine eigene Anwendung**, kannst aber nicht programmieren.
+- **Du arbeitest schon mit KI** und willst mehr Ordnung hineinbringen, oder vom KI-Chat zu einem Agenten wechseln, der direkt in einem Ordner auf deinem Rechner arbeitet.
+- **Du willst ein Projekt im Griff behalten**, ob mit KI oder ganz ohne.
+
+## Was du davon hast
+
+- **Klare Schritte:** Du weißt, was als Nächstes dran ist, von der ersten Idee bis zum letzten Test.
+- **Bessere Vorbereitung:** Die KI bekommt geordnete Vorgaben, bestätigte Entwürfe und einen Plan. Im besten Fall trifft sie damit schneller, was du meinst. Fehler macht sie trotzdem, deshalb testest du das Ergebnis selbst.
+- **Nichts geht unter:** Entscheidungen, Änderungen und Tests stehen in deinem Projekt, auch wenn du einen neuen Chat anfängst oder die KI wechselst.
+- **Du entscheidest:** Kein Vorschlag einer KI wird übernommen, ohne dass du zustimmst.
+
 ## Herunterladen und starten
 
 1. Öffne die [neueste Version](../../releases/latest) und lade `AIanPlan.html` herunter.

@@ -6,6 +6,26 @@ AIanPlan helps you prepare projects, plan them step by step and keep track of wh
 
 ![A project in AIanPlan](bilder/03_Project.png)
 
+## Why AIanPlan exists
+
+Today an AI can build entire applications. But whether the result is any use to you is often decided beforehand: What exactly should be built? What belongs to it and what does not? And how will you know it is finished? If you just start typing, you end up fixing things for a long time.
+
+It was the same for me. In an earlier project with AI I made mistakes in the way I went about it, and they cost a lot of time. That is how AIanPlan came about. It is meant to make working with AI easier, so that people who have hardly used it so far can benefit from it too.
+
+## Who it is for
+
+- **You have little experience with AI** and still want a decent result. If you like, the app shows you step by step what to copy into the AI and where the answer goes.
+- **You have an idea for an application of your own** but cannot program.
+- **You already work with AI** and want to bring more order to it, or move from an AI chat to an agent that works directly in a folder on your computer.
+- **You want to keep a project under control**, with AI or entirely without it.
+
+## What you get out of it
+
+- **Clear steps:** You know what comes next, from the first idea to the last test.
+- **Better preparation:** The AI receives well-ordered requirements, confirmed designs and a plan. At best, it understands sooner what you mean. It still makes mistakes, which is why you test the result yourself.
+- **Nothing gets lost:** Decisions, changes and tests stay in your project, even when you start a new chat or switch to another AI.
+- **You decide:** No suggestion from an AI is accepted unless you agree.
+
 ## Download and start
 
 1. Open the [latest version](../../releases/latest) and download `AIanPlan.html`.
