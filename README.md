@@ -2,6 +2,10 @@
 
 **Deutsch** · [English](README.en.md)
 
+## ⬇ [AIanPlan herunterladen](../../releases/latest/download/AIanPlan.html)
+
+Eine einzige Datei, kostenlos und ohne Installation. Nach dem Herunterladen einfach doppelt anklicken.
+
 Mit AIanPlan bereitest du Projekte vor, planst sie Schritt für Schritt und hältst fest, was entschieden wurde. Allein, mit anderen oder zusammen mit deiner eigenen KI. Alles steckt in einer einzigen HTML-Datei, die auf deinem Rechner läuft. Du brauchst keine Installation, kein Konto und kein Internet.
 
 ![Ein Projekt in AIanPlan](bilder/01_Projekt.png)
@@ -28,7 +32,7 @@ Mir ging es genauso. Bei einem früheren Projekt mit KI habe ich im Ablauf Fehle
 
 ## Herunterladen und starten
 
-1. Öffne die [neueste Version](../../releases/latest) und lade `AIanPlan.html` herunter.
+1. Lade [AIanPlan.html](../../releases/latest/download/AIanPlan.html) herunter. Alle Dateien stehen bei der [neuesten Version](../../releases/latest).
 2. Leg die Datei in einen eigenen Ordner, zum Beispiel „AIanPlan“ unter Dokumente.
 3. Doppelklick auf die Datei. Am besten geht es mit Edge oder Chrome am PC.
 4. Drück „Neues Projekt“. Auf Wunsch führt dich die App Schritt für Schritt.
@@ -85,7 +89,7 @@ Du brauchst nur Node.js ab Version 20, sonst nichts:
 node werkzeuge/bauen.mjs
 ```
 
-Das Ergebnis liegt in `ergebnis/AIanPlan.html`. Der Quellcode steht in `quellcode/`, die Vorlagen für die KI in `vorlagen/`, die Tabellen im [Datenmodell](DATENMODELL.md). Fremde Bibliotheken gibt es nicht.
+Das Ergebnis liegt in `1_AIanPlan_HTML/AIanPlan.html`. Der Quellcode steht in `quellcode/`, die Vorlagen für die KI in `vorlagen/`, die Tabellen im [Datenmodell](DATENMODELL.md). Fremde Bibliotheken gibt es nicht.
 
 ## Lizenz
 

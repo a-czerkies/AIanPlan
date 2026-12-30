@@ -2,6 +2,10 @@
 
 [Deutsch](README.md) · **English**
 
+## ⬇ [Download AIanPlan](../../releases/latest/download/AIanPlan.html)
+
+A single file, free of charge and without installation. After downloading, just double-click it.
+
 AIanPlan helps you prepare projects, plan them step by step and keep track of what was decided. On your own, with others or together with your own AI. Everything is in a single HTML file that runs on your computer. No installation, no account, no internet needed.
 
 ![A project in AIanPlan](bilder/03_Project.png)
@@ -28,7 +32,7 @@ It was the same for me. In an earlier project with AI I made mistakes in the way
 
 ## Download and start
 
-1. Open the [latest version](../../releases/latest) and download `AIanPlan.html`.
+1. Download [AIanPlan.html](../../releases/latest/download/AIanPlan.html). All files are listed with the [latest version](../../releases/latest).
 2. Put the file in a folder of its own, for example “AIanPlan” in your documents.
 3. Double-click the file. It works best with Edge or Chrome on a PC.
 4. Press “New project”. If you like, the app guides you step by step.
@@ -85,7 +89,7 @@ All you need is Node.js version 20 or later:
 node werkzeuge/bauen.mjs
 ```
 
-The result is `ergebnis/AIanPlan.html`. The source code is in `quellcode/`, the templates for the AI are in `vorlagen/`. Code comments and the [data model](DATENMODELL.md) are in German. There are no third-party libraries.
+The result is `1_AIanPlan_HTML/AIanPlan.html`. The source code is in `quellcode/`, the templates for the AI are in `vorlagen/`. Code comments and the [data model](DATENMODELL.md) are in German. There are no third-party libraries.
 
 ## License
 

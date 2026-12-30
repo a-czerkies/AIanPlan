@@ -55,7 +55,7 @@ const html = readFileSync(join(quelle, 'seite.html'), 'utf8').replace(/\r\n/g, '
   // Der Lizenztext steht als Kommentar gleich nach der ersten Zeile. Er liegt vor Skript und Stil und ändert deshalb keine Prüfsumme.
   .replace('<!DOCTYPE html>\n', () => '<!DOCTYPE html>\n<!--\n' + lizenz + '\n-->\n').replace('{{SCHUTZ}}', () => schutz).replace('{{STIL}}', () => stil).replace('{{HANDBUCH}}', () => alsText('HANDBUCH.md')).replace('{{KURZ}}', () => alsText('KURZANLEITUNG.md')).replace('{{MANUAL}}', () => alsText('MANUAL.md')).replace('{{QUICK}}', () => alsText('QUICKSTART.md')).replace('{{SKRIPT}}', () => skript);
 
-const ziel = process.argv[2] ? resolve(process.argv[2]) : join(wurzel, 'ergebnis/AIanPlan.html');
+const ziel = process.argv[2] ? resolve(process.argv[2]) : join(wurzel, '1_AIanPlan_HTML/AIanPlan.html');
 mkdirSync(dirname(ziel), { recursive: true });
 writeFileSync(ziel, html);
 console.log('Gebaut: ' + relative(wurzel, ziel) + ', ' + Math.round(html.length / 1024) + ' KB aus ' + fertig.size + ' Dateien');
