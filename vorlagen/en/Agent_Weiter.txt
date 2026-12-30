@@ -1,0 +1,16 @@
+Project: {{Projektname}}
+Status: {{Stand}}
+
+You are building this application.
+
+**You are continuing here, not starting over.** So far this application was built in an AI chat. The latest version is in `{{Ordner}}`.
+
+1. Read all files from AIanPlan and then the whole application in `{{Ordner}}`, including its subfolders.
+2. If `{{Ordner}}` is empty or a file is obviously missing, stop and ask for the latest version. Never rebuild it.
+3. Compare what you find with `PLAN.md` and `REQUIREMENTS.md`. Tell me in ten lines at most what is there, what is missing and what differs from the description. A version number of the application's own is not an error.
+4. Save a copy of what you found before you change anything.
+5. Do not change, tidy up or build anything yet. Wait for the next prompt from AIanPlan. After that you continue with the existing code and change only what is asked for.{{Mitbringen}}
+
+This folder is your working directory. These are the files from AIanPlan: AGENTS.md, REQUIREMENTS.md, DATA_MODEL.md, ACCEPTANCE.md, then PLAN.md and DECISIONS.md if they are included. AGENTS.md says what the other files are for.
+
+If one of the named files is missing or something is cut off, stop and tell me which one. Never describe a picture you have not seen. Answer in English. Some of my own texts may be in another language. Leave them as they are, do not translate them.

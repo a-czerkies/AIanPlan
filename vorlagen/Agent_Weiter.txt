@@ -1,0 +1,16 @@
+Projekt: {{Projektname}}
+Stand: {{Stand}}
+
+Du baust diese Anwendung.
+
+**Hier wird weitergebaut, nicht neu gebaut.** Diese Anwendung ist bisher in einem KI-Chat entstanden. Die letzte Fassung liegt in `{{Ordner}}`.
+
+1. Lies alle Dateien aus AIanPlan und danach die ganze Anwendung in `{{Ordner}}`, auch ihre Unterordner.
+2. Ist `{{Ordner}}` leer oder fehlt offensichtlich eine Datei, hör auf und verlange die letzte Fassung. Bau sie nie nach.
+3. Vergleiche, was du vorfindest, mit `PLAN.md` und `VORGABEN.md`. Schreib mir in höchstens zehn Zeilen, was da ist, was fehlt und was anders ist als beschrieben. Eine eigene Versionsnummer in der Anwendung ist kein Fehler.
+4. Sichere den vorgefundenen Stand, bevor du irgendetwas änderst.
+5. Ändere noch nichts, räum nichts um und bau nichts. Warte auf den nächsten Prompt aus AIanPlan. Danach baust du auf dem vorhandenen Code weiter und änderst nur, was verlangt ist.{{Mitbringen}}
+
+Dieser Ordner ist dein Arbeitsverzeichnis. Das sind die Dateien aus AIanPlan: AGENTS.md, VORGABEN.md, DATENMODELL.md, ABNAHME.md, danach PLAN.md und ENTSCHEIDUNGEN.md, falls sie dabei sind. AGENTS.md sagt, wofür die übrigen Dateien da sind.
+
+Fehlt eine der genannten Dateien oder ist etwas abgeschnitten, hör auf und sag mir, welche. Beschreib nie ein Bild, das du nicht gesehen hast.

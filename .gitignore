@@ -1,0 +1,8 @@
+# Eigene Projekte und Austauschdateien gehören nicht in das Repository
+*.plan.zip
+*.cockpit.zip
+*.stand.json
+*.abgabe.json
+*.offen.txt
+Thumbs.db
+.DS_Store

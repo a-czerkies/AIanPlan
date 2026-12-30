@@ -1,0 +1,16 @@
+Projekt: {{Projektname}}
+Stand: {{Stand}}
+
+Das ist eine neue Ausgabe zu einem Projekt, an dem du in diesem Arbeitsordner schon arbeitest. Sie liegt in einem eigenen Unterordner. An deinen Dateien hat sich nichts geändert.
+
+{{Baustand}}
+
+1. Lies alle Dateien in diesem Unterordner. Fehlt etwas oder ist etwas abgeschnitten, sag genau, was, und warte. Fehlt eine der genannten Dateien, hör auf und sag mir, welche. Beschreib nie ein Bild, das du nicht gesehen hast. Sonst stellst du keine Fragen. Ausnahme sind fehlende Entwürfe.
+2. Vergleiche sie mit den gleichnamigen Dateien im Arbeitsordner.
+3. Was du im Arbeitsordner ergänzt hast, zum Beispiel den Stand in PLAN.md oder Ergebnisse in TESTS.md, bleibt erhalten. Widersprechen sich beide, gilt die neue Ausgabe, und du meldest es.
+4. Übernimm danach die neuen Inhalte in die Dateien im Arbeitsordner. Sichere vorher den Stand. Die Bilder und Anhänge der neuen Ausgabe kopierst du zusätzlich in die gleichnamigen Ordner im Arbeitsordner, neuere ersetzen ältere mit demselben Namen.
+5. {{Auftrag}}
+
+Den Unterordner lässt du, wie er ist.
+
+{{Antwort}}

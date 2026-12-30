@@ -1,0 +1,17 @@
+Project: {{Projektname}}
+Status: {{Stand}}
+
+This is a new package for a project you are already working on in this working folder. It is in its own subfolder. Nothing has changed in your files.
+
+{{Baustand}}
+
+1. Read all the files in this subfolder. If anything is missing or cut off, say exactly what, and wait. If one of the named files is missing, stop and tell me which one. Never describe a picture you have not seen. Otherwise ask no questions. The exception is missing designs.
+2. Compare them with the files of the same name in the working folder.
+3. Whatever you have added in the working folder, for example the status in PLAN.md or results in TESTS.md, is kept. If the two contradict each other, the new package applies, and you report it.
+4. Then bring the new content into the files in the working folder. Save a copy of the current version first. Copy the images and attachments of the new package also into the folders of the same name in the working folder, newer ones replace older ones with the same name.
+5. {{Auftrag}}
+6. Answer in English. Some of my own texts may be in another language. Leave them as they are, do not translate them.
+
+Leave the subfolder as it is.
+
+{{Antwort}}

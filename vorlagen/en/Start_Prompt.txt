@@ -1,0 +1,17 @@
+Project: {{Projektname}}
+Status: {{Stand}}
+
+You are building this application.
+
+{{Baustand}}
+
+First find out whether you are working in the project folder or only in the chat, and follow “Save a copy of this version” in AGENTS.md.
+
+1. First read all the enclosed files, in this order: AGENTS.md, REQUIREMENTS.md, DATA_MODEL.md, ACCEPTANCE.md, README.md, CHANGELOG.md, IDEAS.md, then PLAN.md, TESTS.md and DECISIONS.md if they are included. After that, look at everything in the folders “images” and “attachments”, if they exist. REVIEW_REQUEST.md is meant for another AI that will review your code later, not for you. After every stage, update only the version and date in it.
+2. Check whether anything is missing or cut off. If so, say exactly what, and wait. If one of the named files is missing, stop and tell me which one. Never describe a picture you have not seen. Otherwise ask no questions. The exception is missing designs.
+3. {{Auftrag}}
+4. Answer in English. Some of my own texts may be in another language. Leave them as they are, do not translate them.
+
+After every stage, record the status in PLAN.md. PLAN.md is part of every saved copy. Follow DECISIONS.md.
+
+{{Antwort}}

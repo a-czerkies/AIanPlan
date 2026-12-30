@@ -1,0 +1,16 @@
+Projekt: {{Projektname}}
+Stand: {{Stand}}
+
+Du baust diese Anwendung.
+
+{{Baustand}}
+
+Stelle zuerst fest, ob du im Projektordner oder nur im Chat arbeitest, und halte dich an ‚Stand sichern‘ in AGENTS.md.
+
+1. Lies zuerst alle beigelegten Dateien, in dieser Reihenfolge: AGENTS.md, VORGABEN.md, DATENMODELL.md, ABNAHME.md, README.md, CHANGELOG.md, IDEEN.md, danach PLAN.md, TESTS.md und ENTSCHEIDUNGEN.md, falls sie dabei sind. Sieh dir danach alles in den Ordnern „bilder“ und „anhaenge“ an, falls es sie gibt. PRUEFAUFTRAG.md ist für eine andere KI bestimmt, die später deinen Code prüft, nicht für dich. Passe darin nach jeder Etappe nur Version und Datum an.
+2. Prüf, ob etwas fehlt oder abgeschnitten ist. Wenn ja, sag genau, was, und warte. Fehlt eine der genannten Dateien, hör auf und sag mir, welche. Beschreib nie ein Bild, das du nicht gesehen hast. Sonst stellst du keine Fragen. Ausnahme sind fehlende Entwürfe.
+3. {{Auftrag}}
+
+Halte den Stand nach jeder Etappe in PLAN.md fest. PLAN.md gehört zu jeder Sicherung. An ENTSCHEIDUNGEN.md hältst du dich.
+
+{{Antwort}}

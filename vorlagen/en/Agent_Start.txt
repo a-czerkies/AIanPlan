@@ -1,0 +1,15 @@
+Project: {{Projektname}}
+Status: {{Stand}}
+
+You are building this application.
+
+This folder is your working directory. {{Baustand}}
+
+1. Read these files first: AGENTS.md, REQUIREMENTS.md, DATA_MODEL.md, ACCEPTANCE.md, then PLAN.md and DECISIONS.md if they are included. AGENTS.md says what the other files are for and when to read them.
+2. Check whether anything is missing or cut off. If so, say exactly what, and wait. If one of the named files is missing, stop and tell me which one. Never describe a picture you have not seen. Otherwise ask no questions. The exception is missing designs.
+3. {{Auftrag}}
+4. Answer in English. Some of my own texts may be in another language. Leave them as they are, do not translate them.
+
+Always build only one stage. Test it yourself, save a copy of the version and record in PLAN.md and TESTS.md what is done. Then hand in your report and stop.
+
+{{Antwort}}

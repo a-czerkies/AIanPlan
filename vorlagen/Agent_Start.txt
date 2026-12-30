@@ -1,0 +1,14 @@
+Projekt: {{Projektname}}
+Stand: {{Stand}}
+
+Du baust diese Anwendung.
+
+Dieser Ordner ist dein Arbeitsverzeichnis. {{Baustand}}
+
+1. Lies zuerst diese Dateien: AGENTS.md, VORGABEN.md, DATENMODELL.md, ABNAHME.md, danach PLAN.md und ENTSCHEIDUNGEN.md, falls sie dabei sind. AGENTS.md sagt, wofür die übrigen Dateien da sind und wann du sie liest.
+2. Prüf, ob etwas fehlt oder abgeschnitten ist. Wenn ja, sag genau, was, und warte. Fehlt eine der genannten Dateien, hör auf und sag mir, welche. Beschreib nie ein Bild, das du nicht gesehen hast. Sonst stellst du keine Fragen. Ausnahme sind fehlende Entwürfe.
+3. {{Auftrag}}
+
+Baue immer nur eine Etappe. Teste sie selbst, sichere den Stand und halte in PLAN.md und TESTS.md fest, was fertig ist. Dann gibst du deinen Bericht ab und bleibst stehen.
+
+{{Antwort}}
