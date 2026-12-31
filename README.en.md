@@ -79,7 +79,7 @@ Whatever you give to an AI leaves your computer. Remove real data, passwords and
 
 There will probably be regular updates. Whether and how often depends on your feedback: use [Issues](../../issues) to tell me what does not work, what you are missing or what works well. I cannot promise updates or replies, because AIanPlan is a private project.
 
-New versions appear here on this page. The app does not look for them by itself. This is how you switch: [Installing a new version](UPDATE.md) (in German).
+New versions appear here on this page. The app does not look for them by itself. This is how you switch: [Installing a new version](UPDATE.md#english).
 
 ## Good to know
 
