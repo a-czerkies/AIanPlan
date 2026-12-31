@@ -75,11 +75,16 @@ Was du einer KI gibst, verlässt deinen Rechner. Nimm vorher echte Daten, Passw�
 - [Neue Version einspielen](UPDATE.md)
 - [Was sich geändert hat](CHANGELOG.md)
 
+## Wie es weitergeht
+
+Voraussichtlich wird es regelmäßig Updates geben. Ob und wie oft, hängt von deiner Rückmeldung ab: Schreib unter [Issues](../../issues), was nicht klappt, was dir fehlt oder was gut funktioniert. Versprechen kann ich Updates und Antworten nicht, denn AIanPlan ist ein privates Projekt.
+
+Neue Versionen erscheinen hier auf der Seite. Die App sucht nicht von selbst danach. So geht der Wechsel: [Neue Version einspielen](UPDATE.md).
+
 ## Gut zu wissen
 
 - Getestet ist AIanPlan mit Edge und Chrome unter Windows. Safari, Firefox und echte Handys und Tablets sind nicht getestet.
 - Entwickelt mit Claude Code, geprüft mit Antigravity, abgenommen von Alan Czerkies.
-- Das ist ein privates Projekt. Fehler kannst du unter „Issues“ melden, eine Antwort kann ich aber nicht versprechen.
 
 ## Selbst bauen
 
